@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja Glam em São Luís - Moda Feminina com Estilo</title>
+  <meta name="description" content="Loja Glam em São Luís - MA. Moda feminina moderna, elegante e acessível. Fale conosco no WhatsApp e venha conferir!">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/5598988107439" target="_blank"
+class="fixed bottom-5 right-5 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg z-50">
+  💬
+</a>
+
+<!-- HERO -->
+<section class="bg-pink-100 py-16 text-center">
+  <h1 class="text-4xl md:text-5xl font-bold text-pink-700">Loja Glam São Luís</h1>
+  <p class="mt-4 text-lg">Loja de roupa feminina em São Luís - MA</p>
+
+  <div class="mt-6 flex flex-col md:flex-row justify-center gap-4">
+    <a href="https://wa.me/5598988107439" target="_blank"
+      class="bg-green-500 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-green-600">
+      Falar no WhatsApp
+    </a>
+
+    <a href="https://www.google.com/maps/search/?api=1&query=Av.+Santa+Isabel+-+Galeria+Portugal+São+Luís"
+      target="_blank"
+      class="bg-gray-800 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-gray-900">
+      Como chegar
+    </a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="py-16 max-w-5xl mx-auto px-4 text-center">
+  <h2 class="text-3xl font-bold mb-6">Sobre a Loja Glam</h2>
+  <p class="text-lg leading-relaxed">
+    A Loja Glam é referência em moda feminina em São Luís, oferecendo peças modernas, elegantes e de alta qualidade.
+    Nosso compromisso é valorizar o estilo e a autoestima de cada cliente, trazendo tendências atualizadas com ótimo custo-benefício.
+    Atendemos com dedicação, garantindo uma experiência de compra única e personalizada.
+  </p>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-10">Nossos Produtos</h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-100 p-6 rounded-lg text-center">
+        <h3 class="font-bold text-xl mb-2">Vestidos</h3>
+        <p>Modelos modernos para todas as ocasiões.</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg text-center">
+        <h3 class="font-bold text-xl mb-2">Conjuntos</h3>
+        <p>Looks completos com estilo e praticidade.</p>
+      </div>
+
+      <div class="bg-gray-100 p-6 rounded-lg text-center">
+        <h3 class="font-bold text-xl mb-2">Moda Casual</h3>
+        <p>Roupas confortáveis para o dia a dia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="py-16 max-w-6xl mx-auto px-4">
+  <h2 class="text-3xl font-bold text-center mb-10">Galeria</h2>
+
+  <div class="grid md:grid-cols-3 gap-6">
+    <img src="https://source.unsplash.com/400x400/?fashion,woman" class="rounded-lg shadow">
+    <img src="https://source.unsplash.com/400x400/?dress,store" class="rounded-lg shadow">
+    <img src="https://source.unsplash.com/400x400/?boutique,clothing" class="rounded-lg shadow">
+  </div>
+</section>
+
+<!-- PROVA SOCIAL -->
+<section class="bg-pink-50 py-16">
+  <div class="max-w-5xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-bold mb-6">O que dizem nossos clientes</h2>
+
+    <p class="text-yellow-500 text-xl mb-6">★★★★★ 4.5 (4 avaliações)</p>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-4 rounded shadow">
+        <p>"Atendimento excelente e roupas lindas!"</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <p>"Sempre encontro peças incríveis aqui."</p>
+      </div>
+      <div class="bg-white p-4 rounded shadow">
+        <p>"Qualidade e estilo em um só lugar."</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="py-16 text-center">
+  <h2 class="text-3xl font-bold mb-6">Localização</h2>
+
+  <p>Av. Santa Isabel - Galeria Portugal</p>
+  <p>Vila Vicente Fialho, São Luís - MA</p>
+
+  <a href="https://www.google.com/maps/search/?api=1&query=Av.+Santa+Isabel+-+Galeria+Portugal+São+Luís"
+    target="_blank"
+    class="inline-block mt-6 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
+    Abrir no Google Maps
+  </a>
+</section>
+
+<!-- RODAPÉ -->
+<footer class="bg-gray-900 text-white py-10 text-center">
+  <p class="mb-2 font-semibold">Loja Glam</p>
+  <p>Telefone: (98) 98810-7439</p>
+  <p>Horário: Abre às 09:30</p>
+
+  <a href="https://wa.me/5598988107439" target="_blank"
+    class="inline-block mt-4 bg-green-500 px-5 py-2 rounded hover:bg-green-600">
+    WhatsApp
+  </a>
+
+  <p class="mt-6 text-sm text-gray-400">© 2026 Loja Glam - Todos os direitos reservados</p>
+</footer>
+
+</body>
+</html>
